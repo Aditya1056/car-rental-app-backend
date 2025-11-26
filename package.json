@@ -1,0 +1,33 @@
+{
+  "name": "carrentalbackend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js",
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.922.0",
+    "@aws-sdk/client-transcribe": "^3.922.0",
+    "@aws-sdk/client-transcribe-streaming": "^3.922.0",
+    "@aws-sdk/s3-request-presigner": "^3.922.0",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "ffmpeg-static": "^5.2.0",
+    "mongoose": "^8.19.2",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
+    "readable-stream": "^4.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
